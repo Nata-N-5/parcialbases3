@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!-- Navbar -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FukushiSql</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Jockey+One&display=swap" rel="stylesheet">
+
+
+<header class="navbar">
+  <a href="index.html" class="logo"></a>
+  <nav class="menu-links">
+   
+    <a href="../index.html">Volver</a>
+  </nav>
+</header>
+
+
+<body>
+<h1 class="titulo">Profesores</h1>
+
+
+  <section class="container">
+    <!-- FORMULARIOS -->
+    <div class="form-container">
+
+    <h2>Ver Todos los profesores</h2>
+    <button id="getAllBtn">Obtener todo</button>
+
+    <h2>Obtener por ID</h2>
+    <form id="getOneMenuForm">
+    <label for="professorId">id:</label>
+    <input type="text" id="professorId" name="professorId" required>
+    <button type="submit">Buscar</button>
+    </form>
+    <ul id="getOneResult"></ul>
+
+      <h2>Ingresar profesor</h2>
+      <form id="postMenuForm">
+        <label for="professorId">professorId:</label>
+        <input type="text" id="professorId" name="professorId" required>
+
+        <label for="name">Nombre:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email" required>
+
+        <label for="category">Category:</label>
+        <input type="text" id="category" name="category" required>
+
+        
+        <label for="state">State:</label>
+        <input type="text" id="state" name="state" required>
+
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="postSqlResult"></p>
+
+    </div>
+
+    <!-- TABLA -->
+    <div class="table-container">
+    <h3 class="table-title">Datos</h3>
+
+      <table id="getAllResult">
+        <thead>
+          <tr>
+            <th>professorId</th>
+            <th>Email</th>
+            <th>Saldo</th>
+            <th>Category</th>
+            <th>State</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <script src="../js/sql/postUser.js"></script>
+</body>
+
+</html>
+
